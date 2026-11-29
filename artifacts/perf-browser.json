@@ -1,0 +1,112 @@
+{
+  "environment": {
+    "browser": "Chromium headless 146",
+    "note": "容器单次/多次采样，非真机基准；仅用于回归对比"
+  },
+  "coldLoad": {
+    "dclMs": [
+      157,
+      74,
+      50,
+      92,
+      50
+    ],
+    "loadMs": [
+      289,
+      124,
+      105,
+      135,
+      90
+    ],
+    "dclStats": {
+      "repeats": 5,
+      "minMs": 50,
+      "medianMs": 74,
+      "maxMs": 157
+    },
+    "loadStats": {
+      "repeats": 5,
+      "minMs": 90,
+      "medianMs": 124,
+      "maxMs": 289
+    },
+    "cards": 114
+  },
+  "searchRerender": {
+    "repeats": 30,
+    "minMs": 0.9,
+    "medianMs": 2.1,
+    "maxMs": 3.9
+  },
+  "detailOpen": {
+    "ms": 40,
+    "panels": 7
+  },
+  "heap": {
+    "usedMB": 1.16,
+    "totalMB": 6.38
+  },
+  "consoleErrors": 0,
+  "pageErrors": 0,
+  "budget": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "首屏卡片数",
+        "actual": 114,
+        "limit": 114,
+        "unit": "条",
+        "passed": true
+      },
+      {
+        "name": "冷加载 DCL 中位",
+        "actual": 74,
+        "limit": 500,
+        "unit": "ms",
+        "passed": true
+      },
+      {
+        "name": "冷加载 load 中位",
+        "actual": 124,
+        "limit": 1000,
+        "unit": "ms",
+        "passed": true
+      },
+      {
+        "name": "搜索重渲染中位",
+        "actual": 2.1,
+        "limit": 20,
+        "unit": "ms",
+        "passed": true
+      },
+      {
+        "name": "详情打开",
+        "actual": 40,
+        "limit": 300,
+        "unit": "ms",
+        "passed": true
+      },
+      {
+        "name": "used JS heap",
+        "actual": 1.16,
+        "limit": 16,
+        "unit": "MB",
+        "passed": true
+      },
+      {
+        "name": "控制台错误",
+        "actual": 0,
+        "limit": 0,
+        "unit": "个",
+        "passed": true
+      },
+      {
+        "name": "未捕获异常",
+        "actual": 0,
+        "limit": 0,
+        "unit": "个",
+        "passed": true
+      }
+    ]
+  }
+}

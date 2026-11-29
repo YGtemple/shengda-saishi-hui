@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "升达赛事汇目录条目",
+  "type": "object",
+  "required": ["meta", "items"],
+  "meta": {
+    "type": "object",
+    "required": ["schemaVersion", "baseline", "verificationPolicy", "counts"],
+    "properties": {
+      "schemaVersion": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+      "title": { "type": "string" },
+      "baseline": {
+        "type": "object",
+        "required": ["repo", "branch", "commit", "collectedAt"],
+        "properties": {
+          "repo": { "type": "string" },
+          "branch": { "type": "string" },
+          "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+          "collectedAt": { "type": "string" }
+        }
+      },
+      "importedAt": { "type": ["string", "null"] },
+      "verificationPolicy": { "type": "string", "minLength": 1 },
+      "counts": { "type": "object" }
+    }
+  },
+  "item": {
+    "type": "object",
+    "required": [
+      "id", "seq", "type", "name", "short", "category", "organizer",
+      "level", "orgType", "orgTier", "url", "link", "levelBasis",
+      "note", "stages", "stageBasis", "topLevel", "evidence"
+    ],
+    "properties": {
+      "id": { "type": "string", "pattern": "^sd-\\d{3}$" },
+      "seq": { "type": "integer", "minimum": 1 },
+      "type": { "type": "string", "enum": ["考试", "竞赛"] },
+      "name": { "type": "string", "minLength": 1 },
+      "short": { "type": "string" },
+      "category": { "type": "string", "minLength": 1 },
+      "organizer": { "type": "string", "minLength": 1 },
+      "level": { "type": "string", "enum": ["国家级", "省级", "校内", "行业级", "待核实"] },
+      "orgType": { "type": "string", "minLength": 1 },
+      "orgTier": {
+        "type": ["string", "null"],
+        "description": "主办层级补充归类：部委 / 省级厅局 / 全国学会 / 行业组织 / 企业 / 校内 / 其他；null 表示基线未归类。仅作参考，不替代获奖级别认定。",
+        "enum": ["部委", "省级厅局", "全国学会", "行业组织", "企业", "校内", "其他", null]
+      },
+      "url": { "type": "string" },
+      "link": {
+        "type": "object",
+        "required": ["status", "source", "checkedAt", "note"],
+        "properties": {
+          "status": { "type": "string", "enum": ["ok", "archive", "broken", "listed"] },
+          "source": { "type": "string", "minLength": 1 },
+          "checkedAt": { "type": ["string", "null"] },
+          "note": { "type": "string" }
+        }
+      },
+      "levelBasis": { "type": "string", "minLength": 1 },
+      "note": { "type": ["string", "null"] },
+      "stages": { "type": ["array", "null"], "items": { "type": "string", "enum": ["校级", "省级", "国家级"] } },
+      "stageBasis": { "type": ["string", "null"] },
+      "topLevel": { "type": ["string", "null"] },
+      "evidence": { "type": ["string", "null"] }
+    },
+    "additionalProperties": false
+  },
+  "enums": {
+    "levels": ["国家级", "省级", "校内", "行业级", "待核实"],
+    "types": ["考试", "竞赛"],
+    "linkStatus": ["ok", "archive", "broken", "listed"],
+    "categories": [
+      "公共考试", "公共比赛", "会计学院", "信息工程学院", "外国语学院",
+      "创新创业教育学院", "建筑工程学院", "体育学院", "机电学院",
+      "文法学院", "艺术学院", "数学与信息科学学院"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "round": 10,
+  "snapshotRound": 8,
+  "reviewDate": "2026-11-29",
+  "note": "仓库内本地门禁快照清单。`round` 为持有本清单的迭代轮次；`snapshotRound` 为门禁快照数值最近一次产出的轮次（R9 / R10 无应用行为与打包输入变更，门禁计数沿用 R8 终态）。权威实现报告 / 逐条台账 / 评审件在对应 Agent 的 artifacts 目录；本清单由 `tools/evidence-check.mjs` 与同目录门禁 JSON 交叉核对，防止快照陈旧。R10（2026-11-29）修正 README 洁净目录口径、清单轮次标签与台账 changedFiles 漏列，业务代码 / SW / 数据集未变。",
+  "dataset": {
+    "path": "data/competitions.json",
+    "sha256": "6b897da21f470492e679b0f132ec15ac74b50d523d836dba4173ec937a5d838e",
+    "bytes": 107394,
+    "items": 114,
+    "counts": { "listed": 23, "ok": 47, "archive": 40, "broken": 4 },
+    "levelDistribution": { "国家级": 70, "省级": 20, "校内": 15, "行业级": 6, "待核实": 3 }
+  },
+  "gates": {
+    "node": { "tests": 75, "pass": 75, "fail": 0 },
+    "e2e": { "pass": 72, "fail": 0, "total": 72, "json": "artifacts/e2e-results.json" },
+    "a11y": { "controls": 155, "focusable": 146, "fails": 0, "warns": 0, "json": "artifacts/a11y-audit.json" },
+    "budget": { "node": true, "browser": true, "network": true },
+    "wwwTotalBytes": 304533,
+    "wwwAssets": 17
+  },
+  "apk": {
+    "reusedFromRound": 8,
+    "file": "apk/shengda-saishi-hui-debug-2.0.3-r8.apk",
+    "bytes": 4213258,
+    "sha256": "4a17ae7f32abfd3f819d25b2a4cb46bc1d92e5ebced2fed3cb2d76825d35aedd",
+    "note": "R9 / R10 未改业务代码 / SW / 数据集等打包输入，沿用 R8 debug 包哈希，未重建；APK 二进制归档在实现方 artifacts，不随仓库分发。"
+  },
+  "snapshots": [
+    "artifacts/e2e-results.json",
+    "artifacts/a11y-audit.json",
+    "artifacts/perf-node.json",
+    "artifacts/perf-browser.json",
+    "artifacts/perf-network.json"
+  ]
+}

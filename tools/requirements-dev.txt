@@ -1,0 +1,3 @@
+# 开发期工具依赖（非运行时依赖，不进入 www/ 与 APK）。
+# 仅在需要重新生成 PWA / 启动器 PNG 图标时安装：python3 -m pip install -r tools/requirements-dev.txt
+pillow>=10.0

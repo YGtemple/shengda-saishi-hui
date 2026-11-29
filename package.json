@@ -1,0 +1,32 @@
+{
+  "name": "shengda-saishi-hui",
+  "version": "2.0.3",
+  "private": true,
+  "description": "郑州升达经贸管理学院校园赛事/考试信息只读目录（零运行时依赖 Web/PWA，Capacitor 包壳）",
+  "type": "module",
+  "scripts": {
+    "import": "node tools/import-baseline.mjs",
+    "validate": "node tools/validate-data.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/*.test.js",
+    "perf": "node tools/perf-check.mjs",
+    "perf:browser": "node tools/perf-browser.mjs",
+    "perf:network": "node tools/perf-network.mjs",
+    "e2e": "node tools/e2e-browser.mjs",
+    "audit": "node tools/a11y-audit.mjs",
+    "evidence:check": "node tools/evidence-check.mjs",
+    "icons": "python3 tools/gen-icons.py",
+    "cap:sync": "cap copy android",
+    "cap:add": "cap add android"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/core": "8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "datasetBytes": 107394,
+  "itemCount": 114,
+  "timing": {
+    "jsonParse": {
+      "repeats": 50,
+      "minMs": 0.174,
+      "medianMs": 0.272,
+      "maxMs": 2.294
+    },
+    "filterAll": {
+      "repeats": 50,
+      "minMs": 0.026,
+      "medianMs": 0.08,
+      "maxMs": 0.934
+    },
+    "filterQuery": {
+      "repeats": 50,
+      "minMs": 0.085,
+      "medianMs": 0.122,
+      "maxMs": 2.133
+    },
+    "summarize": {
+      "repeats": 50,
+      "minMs": 0.028,
+      "medianMs": 0.03,
+      "maxMs": 0.265
+    },
+    "sortByName": {
+      "repeats": 50,
+      "minMs": 0.101,
+      "medianMs": 0.112,
+      "maxMs": 9.802
+    }
+  },
+  "wwwAssets": [
+    {
+      "file": "www/css/styles.css",
+      "bytes": 14554
+    },
+    {
+      "file": "www/data/competitions.json",
+      "bytes": 107394
+    },
+    {
+      "file": "www/icons/icon-192.png",
+      "bytes": 996
+    },
+    {
+      "file": "www/icons/icon-512.png",
+      "bytes": 3788
+    },
+    {
+      "file": "www/icons/icon-maskable-512.png",
+      "bytes": 2719
+    },
+    {
+      "file": "www/index.html",
+      "bytes": 10792
+    },
+    {
+      "file": "www/js/app.js",
+      "bytes": 13857
+    },
+    {
+      "file": "www/js/config.js",
+      "bytes": 615
+    },
+    {
+      "file": "www/js/core/exporter.js",
+      "bytes": 2923
+    },
+    {
+      "file": "www/js/core/filter.js",
+      "bytes": 2784
+    },
+    {
+      "file": "www/js/core/rules.js",
+      "bytes": 6877
+    },
+    {
+      "file": "www/js/core/status.js",
+      "bytes": 1564
+    },
+    {
+      "file": "www/js/core/store.js",
+      "bytes": 8627
+    },
+    {
+      "file": "www/js/dataset.js",
+      "bytes": 107485
+    },
+    {
+      "file": "www/js/views/render.js",
+      "bytes": 16366
+    },
+    {
+      "file": "www/manifest.webmanifest",
+      "bytes": 1227
+    },
+    {
+      "file": "www/sw.js",
+      "bytes": 1965
+    }
+  ],
+  "wwwTotalBytes": 304533,
+  "budget": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "条目数",
+        "actual": 114,
+        "limit": 114,
+        "unit": "条",
+        "passed": true
+      },
+      {
+        "name": "数据集体积",
+        "actual": 107394,
+        "limit": 131072,
+        "unit": "B",
+        "passed": true
+      },
+      {
+        "name": "www 产物体积",
+        "actual": 304533,
+        "limit": 350000,
+        "unit": "B",
+        "passed": true
+      },
+      {
+        "name": "jsonParse 中位耗时",
+        "actual": 0.272,
+        "limit": 2,
+        "unit": "ms",
+        "passed": true
+      },
+      {
+        "name": "filterAll 中位耗时",
+        "actual": 0.08,
+        "limit": 1,
+        "unit": "ms",
+        "passed": true
+      },
+      {
+        "name": "filterQuery 中位耗时",
+        "actual": 0.122,
+        "limit": 2,
+        "unit": "ms",
+        "passed": true
+      },
+      {
+        "name": "summarize 中位耗时",
+        "actual": 0.03,
+        "limit": 1,
+        "unit": "ms",
+        "passed": true
+      },
+      {
+        "name": "sortByName 中位耗时",
+        "actual": 0.112,
+        "limit": 3,
+        "unit": "ms",
+        "passed": true
+      }
+    ]
+  }
+}
