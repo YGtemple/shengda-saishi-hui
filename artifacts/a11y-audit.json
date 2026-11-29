@@ -1,0 +1,50 @@
+{
+  "environment": {
+    "note": "无头 Chromium 容器采样；触控尺寸为视口布局实测，真机缩放另核"
+  },
+  "controls": 155,
+  "keyboard": {
+    "tabs": 12,
+    "focused": 12,
+    "sequence": [
+      "A.skip-link",
+      "INPUT.",
+      "BUTTON.clr",
+      "BUTTON.on",
+      "BUTTON.",
+      "BUTTON.",
+      "BUTTON.",
+      "BUTTON.",
+      "BUTTON.",
+      "SELECT.",
+      "SELECT.",
+      "SELECT."
+    ]
+  },
+  "fails": [],
+  "warns": [],
+  "raw": {
+    "dup": [],
+    "nameless": [],
+    "unlabelled": [],
+    "small": [],
+    "positiveTab": 0,
+    "headingSkip": false,
+    "svgNoHidden": 0,
+    "lang": "zh-CN",
+    "controls": 155,
+    "focusableCount": 146,
+    "focusableNameless": [],
+    "btnNoType": [],
+    "mainCount": 1,
+    "navLabels": [
+      "主导航"
+    ],
+    "h1Count": 1,
+    "skipPresent": true,
+    "skipTargetPresent": true,
+    "liveRegions": 4,
+    "imgsNoAlt": 0
+  },
+  "passed": true
+}

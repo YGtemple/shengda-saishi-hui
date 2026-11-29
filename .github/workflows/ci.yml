@@ -1,0 +1,71 @@
+# Web 侧回归流水线：数据校验 → Node 单测/完整性/SW/fuzz → 构建 → 无头 Chromium E2E / a11y 审计。
+# 说明：
+# - 本工作流尚未在真实 GitHub Actions Runner 上运行过（工作副本未推送远端）；以下步骤与
+#   本地 `npm run` 脚本一一对应，已在洁净目录本地模拟跑通，推送后需首跑留绿灯记录。
+# - Android 仪器化测试（androidTest）需设备 / 模拟器，不在本流水线执行；JVM 单测源集
+#   因应用逻辑全部位于 JS（由 Node 测试覆盖）而保持为空，见 docs/android-build.md。
+# - 流水线不构建 release APK / AAB，不配置签名；发布产物不在本环境生成。
+name: ci
+
+on:
+  push:
+    branches: [main, master]
+  pull_request: {}
+
+jobs:
+  web-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 数据集 schema 与基线口径校验
+        run: npm run validate
+
+      - name: Node 单元 / 完整性 / SW / fuzz 测试
+        run: npm test
+
+      - name: 构建 www/ 产物
+        run: npm run build
+
+      - name: 安装无头 Chromium
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y chromium-browser || sudo apt-get install -y chromium
+          CHROME="$(which chromium-browser || which chromium || true)"
+          if [ -z "$CHROME" ]; then echo "未找到 Chromium" && exit 1; fi
+          echo "CHROMIUM_BIN=$CHROME" >> "$GITHUB_ENV"
+
+      - name: 浏览器端到端回归（搜索/筛选/详情/收藏/导入/转义/离线/PWA）
+        run: npm run e2e
+
+      - name: 可访问性 / 触控目标 / 键盘焦点审计
+        run: npm run audit
+
+      - name: 浏览器性能采样（非阻断，仅留存对比）
+        run: npm run perf:browser
+        continue-on-error: true
+
+      - name: 弱网节流与缓存命中采样（非阻断，仅留存对比）
+        run: npm run perf:network
+        continue-on-error: true
+
+      - name: 上传测试与性能留存产物
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: web-regression-results
+          path: |
+            artifacts/e2e-results.json
+            artifacts/a11y-audit.json
+            artifacts/perf-browser.json
+            artifacts/perf-network.json
+            artifacts/perf-node.json
+          retention-days: 14

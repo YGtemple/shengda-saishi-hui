@@ -1,0 +1,367 @@
+{
+  "pass": 72,
+  "fail": 0,
+  "total": 72,
+  "results": [
+    {
+      "name": "首页卡片 114",
+      "ok": true,
+      "detail": "cards=114"
+    },
+    {
+      "name": "计数文本 114",
+      "ok": true,
+      "detail": "114"
+    },
+    {
+      "name": "分区 chips 13",
+      "ok": true,
+      "detail": "chips=13"
+    },
+    {
+      "name": "broken 徽章 4",
+      "ok": true,
+      "detail": "broken=4"
+    },
+    {
+      "name": "archive 徽章 40",
+      "ok": true,
+      "detail": "archive=40"
+    },
+    {
+      "name": "listed 徽章 23",
+      "ok": true,
+      "detail": "listed=23"
+    },
+    {
+      "name": "单词「数学」有结果",
+      "ok": true,
+      "detail": "n=4"
+    },
+    {
+      "name": "多词 AND 命中 ≤ 单词命中",
+      "ok": true,
+      "detail": "2 ≤ 4"
+    },
+    {
+      "name": "无结果触发空态",
+      "ok": true,
+      "detail": "n=0"
+    },
+    {
+      "name": "类型=考试 → 5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "链接状态=broken → 4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "分区=会计学院 → 21",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "名称排序生效",
+      "ok": true,
+      "detail": "[\"\\\"21世纪杯\\\"全国英语演讲比赛\",\"\\\"东方财富杯\\\"全国大学生金融挑战赛\",\"\\\"工行杯\\\"全国大学生金融科技创新大赛\"]"
+    },
+    {
+      "name": "按跟进状态筛选命中本机标记条目",
+      "ok": true,
+      "detail": "[\"sd-001\"]"
+    },
+    {
+      "name": "无备注时「只看有备注」为空态",
+      "ok": true,
+      "detail": "n=0"
+    },
+    {
+      "name": "sd-001 详情 7 面板",
+      "ok": true,
+      "detail": "panels=7"
+    },
+    {
+      "name": "外链 rel 含 noopener/nofollow",
+      "ok": true,
+      "detail": "noopener noreferrer nofollow"
+    },
+    {
+      "name": "sd-001 展示主办层级字段",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sd-014 listed 渲染可用 http 外链并带 noopener",
+      "ok": true,
+      "detail": "{\"text\":\"返回列表\\n国家级\\n公共比赛\\n官方渠道收录\\n全国大学生市场调查与分析大赛\\n基本信息\\n主办单位\\n中国商业统计学会/教育部统计学类教指委\\n赛事级别\\n国家级\\n所属分区\\n公共比赛\\n主办性质\\n国家行政部门及直属单位\\n主办层级\\n部委\\n赛事简称\\n正大杯·市调赛\\n赛事简介\\n\\n由中国商业统计学会/教育部统计学类教指委主办的国家级赛事。来自官方考试项目页或学院官网通知，未单独复核外链可达性。\\n\\n参加这个比赛有什么用\\n可作为学科竞赛经历写入简历、求职材料与升学自述。\\n获奖情况由主办方颁发证书，可作为个人能力证明。\\n国家级赛事在校内评优、推免、就业中通常认可度更高。\\n是否折算创新创业学分、综合测评加分，以学校教务处与学院当年规定为准，本站不作承诺。\\n级别判定依据\\n\\n由国家行政部门或其直属单位主办，按奖励办法说明1认定为国家级。\\n\\n收录证据：2026-11-29 联网复核：http 入口 200，页面标题「中国商业统计学会」，站内设全国大学生市场调查与分析大赛（正大杯）专题；https 入口在本环境 TLS/连接失败，改用 http。来源 http://www.china-cssc.org/（学会官网）。。\\n\\n依据《郑州升达经贸管理学院学生参加校外学科、技能竞赛获奖奖励办法》（达院字〔2017〕111号）第五条：国家级为「教育部等国家行政部门、国家一级行业学会、各学科专业教学指导委员会等组织举办的全国性竞赛」；省级为「省教育厅等省级行政管理部门组织举办的各类学科竞赛」。参赛获奖级别的最终认定以主办单位文件和获奖证书为依据。\\n\\n来源与核验状态\\n收录来源\\n中国商业统计学会官网（市调大赛专题门户）\\n核验状态\\n官方渠道收录 — 来自官方考试项目页或学院官网通知，未单独复核外链可达性。\\n复核时间\\n2026-11-29\\n报名截止以官方通知为准。\\n本站不写死截止日期：赛程可能调整、延期或改期，请在官方通知页查看当年安排。\\n如发现与官方信息不符，请联系所在学院联络员。\\n打开官方通知\\n☆ 收藏本条\\n本机备注（仅保存在此设备）\\n本机跟进状态（仅保存在此设备）\\n未设置跟进状态\\n想参加\\n准备中\\n已报名\\n已参赛\\n\\n状态仅为本机个人标记：想参加 / 准备中 / 已报名 / 已参赛；本站不登记报名动作、不设截止提醒，报名以官方通知为准。\\n\\n返回列表\\n\\n数据来源：中国商业统计学会官网（市调大赛专题门户）（2026-10-10 采集）\\n本站为校内公益汇总，不替代主办方与教务处官方发布。\",\"href\":\"http://www.china-cssc.org/\",\"rel\":\"noopener noreferrer nofollow\",\"disabled\":false}"
+    },
+    {
+      "name": "sd-023 无链接提示",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sd-039 待核实 + 不可达并存",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "收藏跨刷新持久化",
+      "ok": true,
+      "detail": "[\"sd-001\"]"
+    },
+    {
+      "name": "备注跨刷新持久化",
+      "ok": true,
+      "detail": "准备简历材料"
+    },
+    {
+      "name": "收藏二次刷新仍在",
+      "ok": true,
+      "detail": "[\"sd-001\"]"
+    },
+    {
+      "name": "备注二次刷新仍在",
+      "ok": true,
+      "detail": "准备简历材料"
+    },
+    {
+      "name": "跟进状态跨刷新持久化",
+      "ok": true,
+      "detail": "{\"status\":\"准备中\",\"cards\":114}"
+    },
+    {
+      "name": "详情页回显已保存的跟进状态",
+      "ok": true,
+      "detail": "准备中"
+    },
+    {
+      "name": "清除跟进状态后本机不再留存",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "存储写失败：非阻断提示可见且带重试入口",
+      "ok": true,
+      "detail": "{\"hidden\":false,\"role\":\"status\",\"live\":\"polite\",\"text\":\"本机保存失败\\n\\n收藏、备注或跟进状态未能写入本地存储（可能是存储配额不足，或处于隐私 / 无痕模式）。这些标记不会保留到下次打开页面；请先在「收藏」页导出 JSON 备份，释放部分站点存储后点「重试保存」。浏览赛事目录不受影响。\\n\\n重试保存\",\"btn\":true}"
+    },
+    {
+      "name": "提示为状态区（role=status / aria-live=polite）供读屏播报",
+      "ok": true,
+      "detail": "{\"hidden\":false,\"role\":\"status\",\"live\":\"polite\",\"text\":\"本机保存失败\\n\\n收藏、备注或跟进状态未能写入本地存储（可能是存储配额不足，或处于隐私 / 无痕模式）。这些标记不会保留到下次打开页面；请先在「收藏」页导出 JSON 备份，释放部分站点存储后点「重试保存」。浏览赛事目录不受影响。\\n\\n重试保存\",\"btn\":true}"
+    },
+    {
+      "name": "提示说明未保存风险、备份与恢复方式",
+      "ok": true,
+      "detail": "本机保存失败\n\n收藏、备注或跟进状态未能写入本地存储（可能是存储配额不足，或处于隐私 / 无痕模式）。这些标记不会保留到下次打开页面；请先在「收藏」页导出 JSON 备份，释放部分站点存储后点「重试保存」。浏览赛事目录不受影响。\n\n重试保存"
+    },
+    {
+      "name": "写失败路径未产生页面异常",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "恢复可写后重试探针成功，写失败提示消除",
+      "ok": true,
+      "detail": "{\"hidden\":true,\"status\":{\"failed\":false}}"
+    },
+    {
+      "name": "三个导出按钮点击无页面异常",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "合并：本机收藏保留且追加新条目",
+      "ok": true,
+      "detail": "[\"sd-001\",\"sd-002\"]"
+    },
+    {
+      "name": "合并：本机备注不被覆盖",
+      "ok": true,
+      "detail": "{\"sd-001\":\"准备简历材料\",\"sd-002\":\"备份备注\"}"
+    },
+    {
+      "name": "合并：本机状态不被覆盖，备份状态仅补缺失条目",
+      "ok": true,
+      "detail": "{\"sd-001\":\"准备中\",\"sd-002\":\"想参加\"}"
+    },
+    {
+      "name": "覆盖：二次确认取消后本机收藏不变",
+      "ok": true,
+      "detail": "[\"sd-001\",\"sd-002\"]"
+    },
+    {
+      "name": "覆盖：二次确认取消后本机备注不变",
+      "ok": true,
+      "detail": "{\"sd-001\":\"准备简历材料\",\"sd-002\":\"备份备注\"}"
+    },
+    {
+      "name": "覆盖：二次确认取消后本机跟进状态不变",
+      "ok": true,
+      "detail": "{\"sd-001\":\"准备中\",\"sd-002\":\"想参加\"}"
+    },
+    {
+      "name": "覆盖：两次确认后替换为本机备份集合",
+      "ok": true,
+      "detail": "[\"sd-003\"]"
+    },
+    {
+      "name": "覆盖：备注同步替换",
+      "ok": true,
+      "detail": "{\"sd-003\":\"覆盖备注\"}"
+    },
+    {
+      "name": "覆盖：跟进状态同步替换为备份集合",
+      "ok": true,
+      "detail": "{\"sd-003\":\"已报名\"}"
+    },
+    {
+      "name": "覆盖遇非法条目：未弹出确认对话框",
+      "ok": true,
+      "detail": "dialogs=0"
+    },
+    {
+      "name": "覆盖遇非法条目：本机收藏不变",
+      "ok": true,
+      "detail": "[\"sd-003\"]"
+    },
+    {
+      "name": "覆盖遇非法条目：本机备注不变",
+      "ok": true,
+      "detail": "{\"sd-003\":\"覆盖备注\"}"
+    },
+    {
+      "name": "覆盖遇非法条目：本机跟进状态不变",
+      "ok": true,
+      "detail": "{\"sd-003\":\"已报名\"}"
+    },
+    {
+      "name": "备注中的 HTML 标记被转义，未注入标签",
+      "ok": true,
+      "detail": "<div class=\"dtop\">\n      <button class=\"back\" id=\"backBtn\" type=\"button\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" aria-hidd"
+    },
+    {
+      "name": "搜索标记串不注入脚本节点",
+      "ok": true,
+      "detail": "scripts=0"
+    },
+    {
+      "name": "覆盖非法 JSON：未弹出确认对话框",
+      "ok": true,
+      "detail": "dialogs=0"
+    },
+    {
+      "name": "覆盖非法 JSON：本机收藏不变",
+      "ok": true,
+      "detail": "[\"sd-003\"]"
+    },
+    {
+      "name": "覆盖非法 JSON：本机备注不变",
+      "ok": true,
+      "detail": "{\"sd-003\":\"<img src=x onerror=alert(1)>\\\" onmouseover=\\\"x\"}"
+    },
+    {
+      "name": "覆盖非法 JSON：本机跟进状态不变",
+      "ok": true,
+      "detail": "{\"sd-003\":\"已报名\"}"
+    },
+    {
+      "name": "覆盖非对象数组：未弹出确认对话框",
+      "ok": true,
+      "detail": "dialogs=0"
+    },
+    {
+      "name": "覆盖非对象数组：本机收藏不变",
+      "ok": true,
+      "detail": "[\"sd-003\"]"
+    },
+    {
+      "name": "覆盖非对象数组：本机备注不变",
+      "ok": true,
+      "detail": "{\"sd-003\":\"<img src=x onerror=alert(1)>\\\" onmouseover=\\\"x\"}"
+    },
+    {
+      "name": "覆盖非对象数组：本机跟进状态不变",
+      "ok": true,
+      "detail": "{\"sd-003\":\"已报名\"}"
+    },
+    {
+      "name": "合并：非法 / 非字符串状态取值被剔除",
+      "ok": true,
+      "detail": "{\"sd-003\":\"已报名\"}"
+    },
+    {
+      "name": "损坏本地存储下应用仍启动并渲染 114",
+      "ok": true,
+      "detail": "{\"cards\":114,\"cnt\":\"114\",\"favBadges\":0,\"rawFav\":\"{broken-json\",\"rawStatus\":\"[\\\"not\\\",\\\"an\\\",\\\"object\\\"]\",\"statusBadges\":0}"
+    },
+    {
+      "name": "损坏收藏数据回退为空集合",
+      "ok": true,
+      "detail": "favBadges=0 raw={broken-json"
+    },
+    {
+      "name": "损坏状态数据回退为空集合",
+      "ok": true,
+      "detail": "statusBadges=0 raw=[\"not\",\"an\",\"object\"]"
+    },
+    {
+      "name": "损坏存储未产生页面异常",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "非法路由回退首页 114",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "未知详情 id 回退首页 114",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest.webmanifest 200",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "name": "sw.js 200",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "name": "Service Worker 注册并激活",
+      "ok": true,
+      "detail": "{\"supported\":true,\"scope\":\"http://127.0.0.1:8773/\",\"controller\":true}"
+    },
+    {
+      "name": "SW 预缓存覆盖全部核心模块与图标",
+      "ok": true,
+      "detail": "[true,true,true,true,true,true,true,true,true,true]"
+    },
+    {
+      "name": "192/512/maskable 图标可访问",
+      "ok": true,
+      "detail": "{\"./icons/icon-192.png\":{\"status\":200,\"type\":\"image/png\",\"bytes\":996},\"./icons/icon-512.png\":{\"status\":200,\"type\":\"image/png\",\"bytes\":3788},\"./icons/icon-maskable-512.png\":{\"status\":200,\"type\":\"image/png\",\"bytes\":2719}}"
+    },
+    {
+      "name": "断网重载后应用壳与 114 条目仍渲染",
+      "ok": true,
+      "detail": "{\"cards\":114,\"cnt\":\"114\"}"
+    },
+    {
+      "name": "页面控制台错误 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "未捕获异常 0",
+      "ok": true,
+      "detail": "[]"
+    }
+  ]
+}

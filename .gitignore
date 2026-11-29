@@ -1,0 +1,12 @@
+# 依赖
+node_modules/
+
+# Android 构建产物与本地配置
+android/**/build/
+android/.gradle/
+android/local.properties
+android/app/build/
+
+# 日志与临时
+*.log
+.DS_Store

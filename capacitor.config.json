@@ -1,0 +1,9 @@
+{
+  "appId": "com.github.ygtemple.saishihui",
+  "appName": "升达赛事汇",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "backgroundColor": "#f5f6f2"
+}

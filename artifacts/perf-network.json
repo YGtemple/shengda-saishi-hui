@@ -1,0 +1,152 @@
+{
+  "environment": {
+    "browser": "Chromium headless 146",
+    "note": "容器采样，非真机基准；弱网为 CDP 节流模拟，低端 Android 帧率/内存未度量",
+    "throttle": "slow-3g: latency 400ms, downlink 750kbps, uplink 256kbps"
+  },
+  "slow3gCold": {
+    "samples": [
+      {
+        "dclMs": 87,
+        "loadMs": 131,
+        "cards": 114
+      },
+      {
+        "dclMs": 62,
+        "loadMs": 108,
+        "cards": 114
+      },
+      {
+        "dclMs": 77,
+        "loadMs": 122,
+        "cards": 114
+      }
+    ],
+    "dclStats": {
+      "repeats": 3,
+      "minMs": 62,
+      "medianMs": 77,
+      "maxMs": 87
+    },
+    "loadStats": {
+      "repeats": 3,
+      "minMs": 108,
+      "medianMs": 122,
+      "maxMs": 131
+    },
+    "cards": 114
+  },
+  "warmCacheSecondLoad": {
+    "samples": [
+      {
+        "dclMs": 66,
+        "loadMs": 151,
+        "cards": 114
+      },
+      {
+        "dclMs": 96,
+        "loadMs": 149,
+        "cards": 114
+      }
+    ],
+    "dclStats": {
+      "repeats": 2,
+      "minMs": 66,
+      "medianMs": 96,
+      "maxMs": 96
+    },
+    "loadStats": {
+      "repeats": 2,
+      "minMs": 149,
+      "medianMs": 151,
+      "maxMs": 151
+    },
+    "cards": 114
+  },
+  "resourceCacheHits": {
+    "total": 10,
+    "fromCache": 10,
+    "sample": [
+      {
+        "name": "styles.css",
+        "transferSize": 0
+      },
+      {
+        "name": "app.js",
+        "transferSize": 0
+      },
+      {
+        "name": "dataset.js",
+        "transferSize": 0
+      },
+      {
+        "name": "config.js",
+        "transferSize": 0
+      },
+      {
+        "name": "rules.js",
+        "transferSize": 0
+      },
+      {
+        "name": "filter.js",
+        "transferSize": 0
+      }
+    ]
+  },
+  "consoleErrors": 0,
+  "pageErrors": 0,
+  "budget": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "慢 3G DCL 中位",
+        "actual": 77,
+        "limit": 3000,
+        "unit": "ms",
+        "passed": true
+      },
+      {
+        "name": "慢 3G load 中位",
+        "actual": 122,
+        "limit": 4000,
+        "unit": "ms",
+        "passed": true
+      },
+      {
+        "name": "回暖 DCL 中位",
+        "actual": 96,
+        "limit": 1000,
+        "unit": "ms",
+        "passed": true
+      },
+      {
+        "name": "二次加载缓存命中比例",
+        "actual": 1,
+        "limit": 1,
+        "unit": "ratio",
+        "passed": true
+      },
+      {
+        "name": "首屏卡片数",
+        "actual": 114,
+        "limit": 114,
+        "unit": "条",
+        "passed": true
+      },
+      {
+        "name": "控制台错误",
+        "actual": 0,
+        "limit": 0,
+        "unit": "个",
+        "passed": true
+      },
+      {
+        "name": "未捕获异常",
+        "actual": 0,
+        "limit": 0,
+        "unit": "个",
+        "passed": true
+      }
+    ]
+  }
+}

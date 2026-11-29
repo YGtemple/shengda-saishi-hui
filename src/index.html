@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4a6b52">
+  <meta name="description" content="郑州升达经贸管理学院校园赛事与考试只读目录：按学院与级别浏览，直达官方通知；本地收藏，不上传数据。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>升达赛事汇 · 校园比赛一站查</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234a6b52'/%3E%3Cpath d='M22 16h20v14c0 8-5 13-10 13s-10-5-10-13z' fill='none' stroke='%23fff' stroke-width='3.5'/%3E%3Cpath d='M22 19h-5a5 5 0 005 7M42 19h5a5 5 0 01-5 7M27 46h10M32 46v7M25 53h14' stroke='%23d9a441' stroke-width='3.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#list">跳到赛事列表</a>
+
+  <!-- ══════════ 赛事首页 ══════════ -->
+  <main id="v-home" data-view="home">
+    <header class="topbar">
+      <div class="school">郑州升达经贸管理学院</div>
+      <h1>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 4h8v6a4 4 0 01-8 0z"/><path d="M8 5H5a3 3 0 003 4M16 5h3a3 3 0 01-3 4M10 17h4M12 17v3M9 20h6"/></svg>
+        升达赛事汇
+      </h1>
+      <div class="tag">学科竞赛 · 创新创业 · 公共考试，直达官方通知入口</div>
+      <div class="demo" id="demoFlag">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg>
+        演示版 · 赛程以主办方官方通知为准
+      </div>
+      <div class="stat" id="statBar" aria-label="收录统计"></div>
+    </header>
+
+    <section class="toolbar" aria-label="筛选工具栏">
+      <div class="search" id="searchWrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <label class="sr" for="q">搜索比赛名称、简称或主办单位</label>
+        <input id="q" type="search" placeholder="搜名称、简称、主办单位" autocomplete="off" enterkeyhint="search">
+        <button class="clr" id="qClear" type="button" aria-label="清空搜索">×</button>
+      </div>
+
+      <div class="seg" role="group" aria-label="按级别筛选" id="levelSeg"></div>
+
+      <div class="inline-filters">
+        <label class="select-wrap">
+          <span class="sr">按类型筛选</span>
+          <select id="typeFilter" aria-label="按类型筛选">
+            <option value="全部">全部类型</option>
+            <option value="竞赛">竞赛</option>
+            <option value="考试">考试</option>
+          </select>
+        </label>
+        <label class="select-wrap">
+          <span class="sr">按链接状态筛选</span>
+          <select id="linkFilter" aria-label="按链接核验状态筛选">
+            <option value="全部">全部链接状态</option>
+            <option value="ok">基线已归档官方文件</option>
+            <option value="archive">官方页面存档</option>
+            <option value="listed">官方渠道收录</option>
+            <option value="broken">基线链接不可达</option>
+          </select>
+        </label>
+        <label class="select-wrap">
+          <span class="sr">排序方式</span>
+          <select id="sortSelect" aria-label="排序方式">
+            <option value="default">按收录顺序</option>
+            <option value="name">按名称排序</option>
+          </select>
+        </label>
+        <label class="select-wrap">
+          <span class="sr">按本机跟进状态筛选</span>
+          <select id="statusFilter" aria-label="按本机跟进状态筛选">
+            <option value="全部">全部跟进状态</option>
+            <option value="想参加">想参加</option>
+            <option value="准备中">准备中</option>
+            <option value="已报名">已报名</option>
+            <option value="已参赛">已参赛</option>
+          </select>
+        </label>
+        <button class="chip-toggle" id="favOnly" type="button" aria-pressed="false">只看收藏</button>
+        <button class="chip-toggle" id="noteOnly" type="button" aria-pressed="false">只看有备注</button>
+      </div>
+
+      <div class="chips-wrap" id="chipsWrap"><div class="chips" id="chips" role="group" aria-label="按学院分区筛选"></div></div>
+    </section>
+
+    <div class="meta">
+      <span>共 <b id="cnt">0</b> 项</span>
+      <button class="reset" id="reset" type="button" hidden>清除筛选</button>
+    </div>
+
+    <div class="legend" id="legendBar"></div>
+    <div class="list" id="list" aria-live="polite"></div>
+  </main>
+
+  <!-- ══════════ 详情 ══════════ -->
+  <main id="v-detail" data-view="detail" hidden><div class="shell"><div class="detail" id="detailRoot"></div></div></main>
+
+  <!-- ══════════ 收藏 ══════════ -->
+  <main id="v-fav" data-view="favorites" hidden>
+    <div class="page">
+      <h2 class="h">我的收藏</h2>
+      <p class="sub">收藏、备注与跟进状态只保存在本机浏览器（或应用本地存储），不上传服务器，不要求登录。跟进状态在赛事详情页设置；回到「赛事」列表可按跟进状态、「只看有备注」筛选。</p>
+      <div class="fav-actions">
+        <button class="btn" id="exportFav" type="button">导出收藏备份（JSON）</button>
+        <label class="select-wrap">
+          <span class="sr">导入方式</span>
+          <select id="importMode" aria-label="导入方式">
+            <option value="merge">合并导入（保留本机收藏与备注）</option>
+            <option value="overwrite">覆盖导入（替换本机全部收藏与备注）</option>
+          </select>
+        </label>
+        <button class="btn" id="importFav" type="button">导入收藏备份</button>
+        <button class="btn ghost" id="exportDirJson" type="button">导出目录（JSON）</button>
+        <button class="btn ghost" id="exportDirCsv" type="button">导出目录（CSV）</button>
+        <button class="btn ghost" id="clearFav" type="button">清空本机收藏、备注与状态</button>
+        <input type="file" id="importFile" accept="application/json,.json" hidden aria-label="导入收藏备份 JSON 文件">
+      </div>
+      <p class="sub" id="importHint">合并：保留本机已有收藏、备注与状态，仅补充备份中缺失的条目；覆盖：本机全部收藏、备注与状态将被备份替换，执行前需两次确认，操作不可恢复。</p>
+      <div class="list" id="favList" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <!-- ══════════ 找队友（占位，未配置外部表单） ══════════ -->
+  <main id="v-team" data-view="team" hidden>
+    <div class="page">
+      <h2 class="h">找队友</h2>
+      <p class="sub">组队入口尚未配置外部收集表；本站不发布联系方式、不做身份核验承诺。</p>
+      <div class="notice">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 9v4M12 16.5v.5"/></svg>
+        <div class="tx">
+          <b>防诈骗提醒：</b>组队不涉及任何费用。凡以「报名费」「材料费」「保证金」「培训费」为名要求转账、垫付，或让你点击陌生链接、下载不明 App 的，一律是诈骗。
+        </div>
+      </div>
+      <div class="sec" id="teamLinks"></div>
+    </div>
+  </main>
+
+  <!-- ══════════ 说明 ══════════ -->
+  <main id="v-help" data-view="help" hidden>
+    <div class="page">
+      <h2 class="h">使用说明</h2>
+      <div id="helpBody"></div>
+      <p class="dfoot" id="icpLine"></p>
+    </div>
+  </main>
+
+  <nav class="nav" aria-label="主导航">
+    <a href="#/home" data-r="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10l8-6 8 6v9a1 1 0 01-1 1h-5v-6h-4v6H5a1 1 0 01-1-1z"/></svg>
+      赛事
+    </a>
+    <a href="#/favorites" data-r="favorites">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.5-9-8.5C1.5 8 4 5 7 5c2 0 3.5 1 5 3 1.5-2 3-3 5-3 3 0 5.5 3 4 6.5C19 15.5 12 20 12 20z"/></svg>
+      收藏
+    </a>
+    <a href="#/team" data-r="team">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><path d="M16 5.2a3 3 0 010 5.6M17.5 14.6c1.7.5 2.9 1.8 3.2 3.9"/></svg>
+      找队友
+    </a>
+    <a href="#/help" data-r="help">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3a2.6 2.6 0 015 .9c0 1.7-2.4 2-2.4 3.6"/><circle cx="12" cy="17" r=".7" fill="currentColor" stroke="none"/></svg>
+      说明
+    </a>
+  </nav>
+
+  <aside id="storageNotice" class="storage-notice" role="status" aria-live="polite" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 9v4M12 16.5v.5"/></svg>
+    <div class="tx">
+      <b>本机保存失败</b>
+      <p>收藏、备注或跟进状态未能写入本地存储（可能是存储配额不足，或处于隐私 / 无痕模式）。这些标记不会保留到下次打开页面；请先在「收藏」页导出 JSON 备份，释放部分站点存储后点「重试保存」。浏览赛事目录不受影响。</p>
+      <button type="button" id="storageRetry" class="btn ghost">重试保存</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div id="errorRoot" hidden></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
